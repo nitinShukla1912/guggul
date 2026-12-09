@@ -1,0 +1,3 @@
+docker run -it --rm -v $(pwd):/data plantgenomics/entap:latest EnTAP --config  --entap-ini /data/entap_config.ini --run-ini /data/entap_run2.params --out-dir /data/entap_run2 --threads 150 --database refseq_plant
+#docker run -it --rm -v $(pwd):/data plantgenomics/entap:latest EnTAP --run  --run-ini /data/entap_run.params --entap-ini /data/entap_config.ini -t 150 --out-dir /data/entap/final_results_with_nrplant
+docker run -it --rm -v $(pwd):/data plantgenomics/entap:latest EnTAP --run  --run-ini /data/entap_run.params --entap-ini /data/entap_config.ini -t 10 --out-dir /data/entap/final_results_with_nrplant2

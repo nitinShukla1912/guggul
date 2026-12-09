@@ -1,0 +1,1 @@
+docker run --rm -v $(pwd):/data -w /data trinityrnaseq/transdecoder TransDecoder.LongOrfs -t Clean.Trinity.fasta --output_dir Transdecoder_test_for_hmmscan
